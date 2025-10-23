@@ -1,5 +1,6 @@
-- 👋 Hi, I’m @yooyolanda
-- 📫 How to reach me : yolanda.cheung.1997@gmail.com
+- 👋 Hi, I’m @Yolanda
+- Headhunter_Blockchain/Web3/Crypto
+- 📫 How to reach me : yolanda@talent-era,com
 
 <!---
 yooyolanda/yooyolanda is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
