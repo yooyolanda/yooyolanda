@@ -11,4 +11,11 @@
 
 - 🤖 On the AI side, I focus on engineers building **AI tools for investment research and trading**.
 
-- 📫 Get in touch at **[yolanda@al-access.com](mailto:yolanda@al-access.com)**.
+## Selected Open Roles
+
+| Role | Location | Focus |
+| --- | --- | --- |
+| Junior Quantitative Researcher | Hong Kong | Alpha factor research · Python |
+| AI Solution Engineer – Trading & Research | Beijing / Shanghai / Hong Kong | LLM agents for quant research workflows |
+
+📫 Get in touch at **[yolanda@al-access.com](mailto:yolanda@al-access.com)**.
