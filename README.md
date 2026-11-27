@@ -1,8 +1,14 @@
-- 👋 Hi, I’m @Yolanda
-- ☎️ Headhunter_Blockchain/Web3/Crypto
-- 📫 How to reach me : yolanda@talent-era,com
+<h1 align="center">Hi 👋, I’m Yolanda Zhang</h1>
+<h3 align="center">Principal Consultant at Alpha Access</h3>
 
-<!---
-yooyolanda/yooyolanda is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+![Profile views](https://komarev.com/ghpvc/?username=yooyolanda&label=Profile%20views&color=blue&style=flat)
+
+- 🔎 I recruit for **quantitative trading, digital assets, and applied AI**.
+
+- 📍 I cover opportunities in **Hong Kong, Shanghai, Shenzhen, and Beijing**.
+
+- 📈 On the quant side, I work with **researchers, developers, and low-latency trading engineers**.
+
+- 🤖 On the AI side, I focus on engineers building **AI tools for investment research and trading**.
+
+- 📫 Get in touch at **[yolanda@al-access.com](mailto:yolanda@al-access.com)**.
